@@ -5,7 +5,7 @@ Welcome to the EnchulameElPaper wiki!
 
 <table style="width:100%">
   <tr>
-    <th>Nombre completo</th>
+    <th>Nombre</th>
     <th>Experiencias</th> 
   </tr>
   <tr>
