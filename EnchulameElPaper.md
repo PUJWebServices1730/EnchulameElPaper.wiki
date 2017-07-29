@@ -9,16 +9,16 @@ Welcome to the EnchulameElPaper wiki!
     <th>Experiencias</th> 
   </tr>
   <tr>
-    <td>Alejandra Guerrero</td>
-    <td>Estudiante de ingeniería de sistemas de 9 semestre. <br>
-Conocimientos en .NET, Java EE, java, PHP, C++, Python y SQL. <br>
-Realizando énfasis en construcción de software.
-</td> 
-  </tr>
-  <tr>
     <td>Magda Mejía</td>
     <td>Estudiante de ingeniería de sistemas de 8 semestre.  <br>
 Conocimientos en .NET, java, PHP, C++, y SQL. <br>
+Realizando énfasis en construcción de software.
+</td> 
+  </tr>
+<tr>
+    <td>Alejandra Guerrero</td>
+    <td>Estudiante de ingeniería de sistemas de 9 semestre. <br>
+Conocimientos en .NET, Java EE, java, PHP, C++, Python y SQL. <br>
 Realizando énfasis en construcción de software.
 </td> 
   </tr>
