@@ -1,4 +1,4 @@
-[SECCIÓN BIBLIOGRÁFIA](https://github.com/PUJWebServices1730/EnchulameElPaper/BIBLIOGRAFÍAS)
+[SECCIÓN BIOGRÁFICA](https://github.com/PUJWebServices1730/EnchulameElPaper/BIOGRAFÍAS)
 
 ![](https://media.giphy.com/media/T8Dhl1KPyzRqU/giphy.gif)
 
