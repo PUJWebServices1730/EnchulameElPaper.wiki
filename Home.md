@@ -1,3 +1,5 @@
+_**## Esta es la página enchulada del grupo C++QueTu. A continuación encontrará los links más relevantes de nuestros avances de proyecto.**_
+
 [SECCIÓN BIOGRÁFICA](https://github.com/PUJWebServices1730/EnchulameElPaper/wiki/Biografías)
 
 ![](https://media.giphy.com/media/T8Dhl1KPyzRqU/giphy.gif)
