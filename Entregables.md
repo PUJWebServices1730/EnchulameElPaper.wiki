@@ -1,5 +1,6 @@
 # Diagrama de casos de uso
-[Casos de uso](Diagrama de Casos de Uso.pd)
+[https://github.com/PUJWebServices1730/EnchulameElPaper/blob/master/Entregables/Diagramas/Diagrama%20de%20Casos%20de%20Uso.pdf](Casos de uso)
+![Casos Uso](https://github.com/PUJWebServices1730/EnchulameElPaper/blob/master/Entregables/Diagramas/Diagrama%20de%20Casos%20de%20Uso.pdf)
 
 # Diagrama de clases
 ![Clases](https://github.com/PUJWebServices1730/EnchulameElPaper/blob/master/Entregables/Semana%201/DiagramaClases.jpg)
